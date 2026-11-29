@@ -42,6 +42,11 @@ claude plugins install pipewire-audio@danielrosehill --scope project
 - `parecord` and `sox` for level analysis.
 - For `dictation-mic-tune`: an RNNoise LADSPA plugin (e.g. `rnnoise-ladspa-plugin` on Debian/Ubuntu, or `noise-suppression-for-voice` from upstream).
 
+## Complementary plugins
+
+- [`easy-effects-manager`](https://github.com/danielrosehill/Easy-Effects-Manager): Manage Easy Effects on Linux: maintain a preset library, install/export presets, bind autoload to specific mics, test…
+- [`home-audio`](https://github.com/danielrosehill/Home-Audio): Network speakers and multi-room audio across backends (Music Assistant, Lyrion/Squeezelite, Snapcast): install servers…
+
 ## License
 
 MIT
